@@ -11,15 +11,15 @@ const products = [
     {
         id: 2,
         name: "Светодиодный венок из сосны",
-        article: "GRN 122 CM 420 TPC",
-        price: 6767,
+        article: "ALS 76400 122 CM",
+        price: 24300,
         image: "images/img2.png"
     },
     {
         id: 3,
         name: "Заснеженный венок из сосны",
-        article: "HE-93308",
-        price: 6800,
+        article: "ALS 75 CM",
+        price: 18500,
         image: "images/img3.png"
     },
     {
@@ -46,43 +46,43 @@ const products = [
     {
         id: 7,
         name: "",
-        article: "HE-93",
-        price: 6767,
+        article: "SA 45833",
+        price: 950,
         image: "images/img7.png"
     },
     {
         id: 8,
         name: "",
         article: "",
-        price: 6767,
+        price: 1800,
         image: "images/img8.jpg"
     },
     {
         id: 9,
         name: "",
         article: "",
-        price: 6767,
+        price: 1800,
         image: "images/img9.png"
     },
     {
         id: 10,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 2400,
         image: "images/img10.png"
     },
     {
         id:11,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 1600,
         image: "images/img11.png"
     },
     {
         id:12,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 1200,
         image: "images/img12.jpg"
     },
     {
@@ -130,15 +130,15 @@ const products = [
     {
         id:19,
         name: "",
-        article: "HE-93",
-        price: 6767,
+        article: "TR 18213",
+        price: 1500,
         image: "images/img19.png"
     },
     {
         id:20,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 2500,
         image: "images/img20.png"
     },
     {
@@ -152,56 +152,56 @@ const products = [
         id:22,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 650,
         image: "images/img22.png"
     },
     {
         id:23,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 2600,
         image: "images/img23.png"
     },
     {
         id:24,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 2200,
         image: "images/img24.png"
     },
     {
         id:25,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 2200,
         image: "images/img25.png"
     },
     {
         id:26,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 1200,
         image: "images/img26.png"
     },
     {
         id:27,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 1800,
         image: "images/img28.png"
     },
     {
         id:28,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 1800,
         image: "images/img27.png"
     },
     {
         id:29,
         name: "",
-        article: "HE-93",
-        price: 6767,
+        article: "",
+        price: 1700,
         image: "images/img29.png"
     }
     
