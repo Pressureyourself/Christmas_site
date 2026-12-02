@@ -3,10 +3,10 @@
 const products = [
     {
         id: 1,
-        name: "Розовая фея",
-        article: "PNK 28 CM",
-        price: 676767,
-        image: "images/img1.png"
+        name: "Box/6",
+        article: "UG 60405",
+        price: 1200,
+        image: "images/img30.png"
     },
     {
         id: 2,
@@ -22,25 +22,26 @@ const products = [
         price: 18500,
         image: "images/img3.png"
     },
-    {
-        id: 4,
-        name: "Фея тиффани",
-        article: "HE-9330809",
-        price: 6767,
-        image: "images/img4.png"
-    },
+    // ,
+    // {
+    //     id: 4,
+    //     name: "Фея тиффани",
+    //     article: "HE-9330809",
+    //     price: 6767,
+    //     image: "images/img4.png"
+    // },
     {
         id: 5,
         name: "Новогодние шары",
         article: "HE-9323",
-        price: 3500,
+        price: 1200,
         image: "images/img5.png"
     },
     {
         id: 6,
         name: "Рождественская балерина",
         article: "HE-9323",
-        price: 6767,
+        price: 18000,
         image: "images/img6.png"
     },
     {
@@ -89,42 +90,42 @@ const products = [
         id:13,
         name: "",
         article: "HE",
-        price: 6767,
+        price: 1200,
         image: "images/img13.png"
     },
     {
         id:14,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 1200,
         image: "images/img14.png"
     },
-    {
-        id:15,
-        name: "",
-        article: "HE-93",
-        price: 6767,
-        image: "images/img15.png"
-    },
+    // {
+    //     id:15,
+    //     name: "",
+    //     article: "HE-93",
+    //     price: 6767,
+    //     image: "images/img15.png"
+    // },
     {
         id:16,
         name: "",
         article: "HE",
-        price: 6767,
+        price: 1500,
         image: "images/img16.png"
     },
     {
         id:17,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 3000,
         image: "images/img17.png"
     },
     {
         id:18,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 800,
         image: "images/img18.png"
     },
     {
@@ -145,7 +146,7 @@ const products = [
         id:21,
         name: "",
         article: "HE-93",
-        price: 6767,
+        price: 1400,
         image: "images/img21.png"
     },
     {
@@ -203,6 +204,20 @@ const products = [
         article: "",
         price: 1700,
         image: "images/img29.png"
+    },
+    {
+        id:30,
+        name: "",
+        article: "",
+        price: 2900,
+        image: "images/img31.png"
+    },
+    {
+        id:31,
+        name: "",
+        article: "",
+        price: 1400,
+        image: "images/img32.png"
     }
     
 ];
