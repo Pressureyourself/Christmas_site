@@ -218,7 +218,15 @@ const products = [
         article: "",
         price: 1400,
         image: "images/img32.png"
+    },
+    {
+        id:32,
+        name: "",
+        article: "",
+        price: 650,
+        image: "images/img33.jpg"
     }
+    
     
 ];
 
